@@ -1,0 +1,12 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>건강기록</title></head>
+<body>
+<h2>개인 건강기록</h2>
+<ul>
+  {% for i in (1..40) %}
+  <li><a href="health_record_{{'%02d'|format(i)}}.html">{{i}}번</a></li>
+  {% endfor %}
+</ul>
+</body>
+</html>
